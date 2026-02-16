@@ -1,0 +1,38 @@
+/* Custom styles for the button */
+.sneaky-unsubscribe-btn {
+  font-weight: bold !important;
+  border: 1px solid transparent !important;
+  padding: 0 15px !important;
+  border-radius: 4px !important;
+  line-height: 24px !important; /* Adjust based on Gmail's current button height */
+  height: 36px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: background-color 0.2s;
+  min-width: 120px !important;
+  gap: 8px !important;
+}
+
+.sneaky-unsubscribe-btn:hover {
+  background-color: #d33828 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Spinner */
+.sneaky-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: sneaky-spin 1s linear infinite;
+}
+
+@keyframes sneaky-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

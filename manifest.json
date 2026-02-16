@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Sneaky Unsubscribe",
+  "version": "1.0",
+  "description": "Finds and highlights unsubscribe links using local AI.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://mail.google.com/*"],
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["assets/content.js"],
+      "css": ["assets/content.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/aiBridge.js"],
+      "matches": ["https://mail.google.com/*"]
+    }
+  ]
+}
